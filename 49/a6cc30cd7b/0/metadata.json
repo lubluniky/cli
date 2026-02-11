@@ -1,0 +1,31 @@
+{
+  "cli_version": "dev",
+  "checkpoint_id": "49a6cc30cd7b",
+  "session_id": "0ef3d597-fbef-4f8c-bcfe-13049bb456cf",
+  "strategy": "manual-commit",
+  "created_at": "2026-02-11T16:16:54.830597Z",
+  "branch": "test/strategy-registry-tests",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "cmd/entire/cli/strategy/registry_test.go"
+  ],
+  "agent": "Claude Code",
+  "transcript_identifier_at_start": "fb7951a9-1907-47f8-851d-f2ee15653de1",
+  "token_usage": {
+    "input_tokens": 47,
+    "cache_creation_tokens": 63813,
+    "cache_read_tokens": 1095964,
+    "output_tokens": 249,
+    "api_call_count": 21
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-02-11T16:16:54.662329Z",
+    "agent_lines": 236,
+    "human_added": 76,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 312,
+    "agent_percentage": 75.64102564102564
+  },
+  "transcript_path": ".claude/projects/-Users-borkiss---cli/0ef3d597-fbef-4f8c-bcfe-13049bb456cf.jsonl"
+}
